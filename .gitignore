@@ -1,0 +1,4 @@
+ollama_data/
+webui_data/
+*.log
+.env
